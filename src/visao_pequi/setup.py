@@ -22,6 +22,8 @@ setup(
         "console_scripts": [
             "sensor_bridge = visao_pequi.sensor_bridge:main",
             "safety_fsm = visao_pequi.safety_fsm:main",
+            "vision_node = visao_pequi.vision_node:main",
+            "yolo_node = visao_pequi.yolo_node:main",
         ],
     },
 )
