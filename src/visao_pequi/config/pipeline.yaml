@@ -1,0 +1,14 @@
+sensor_bridge:
+  ros__parameters:
+    rgb_topic: /oak/rgb/image_raw
+    depth_topic: /oak/stereo/depth
+    depth_window_radius: 2
+    log_period_sec: 1.0
+
+safety_fsm:
+  ros__parameters:
+    observation_topic: /visao_pequi/observations
+    cmd_vel_topic: /cmd_vel
+    siren_topic: /iot_siren
+    person_stop_distance_m: 1.5
+    obstacle_stop_distance_m: 1.0
